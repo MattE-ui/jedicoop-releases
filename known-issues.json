@@ -1,20 +1,21 @@
 {
-  "updated": "2026-10-23",
+  "updated": "2026-11-29",
   "issues": [
     {
       "id": "bracca-together",
-      "title": "Playing Bracca together can break or get out of step",
-      "status": "workaround",
-      "fixedIn": "",
-      "body": "Bracca played as co-op is still buggy: the two games can drift apart, and story moments may not line up.",
-      "workaround": "The host can set BRACCA to Skip, or to Each on your own, before starting the journey.",
+      "title": "Playing Bracca together could break or get out of step",
+      "status": "fixed",
+      "fixedIn": "0.32.2",
+      "body": "Bracca now plays together from the start: shared moments line up for both of you, and the parts that are each player's own (Prauf's path, the wing slide, the train cars) no longer get moved on by your partner. Every new journey starts on Bracca.",
+      "workaround": "",
       "keywords": [
         "bracca",
         "train",
         "opening",
         "skip",
-        "co-op setting",
-        "out of sync"
+        "out of sync",
+        "prauf",
+        "scrapyard"
       ]
     },
     {
@@ -22,16 +23,17 @@
       "title": "DUEL or HOST JOURNEY says LOCKED",
       "status": "workaround",
       "fixedIn": "",
-      "body": "Duels need the Duelist role and journeys need the Journey role in the Jedi Co-op Discord. Without the role, that entry is locked.",
-      "workaround": "Apply with /apply tester. Once you're approved it unlocks within about 5 minutes. Make sure you're signed in with Discord in the launcher.",
+      "body": "HOST JOURNEY, JOIN JOURNEY and DUEL are open to approved playtesters while a playtest is running. Otherwise they say LOCKED.",
+      "workaround": "Apply with /apply tester when applications are open. Once you're approved, sign in with Discord in the launcher; it unlocks within about 5 minutes. Outside playtest times the game says when the next one opens.",
       "keywords": [
         "locked",
         "duel",
         "journey",
         "host",
         "join",
-        "role",
-        "access"
+        "access",
+        "playtest",
+        "approved"
       ]
     },
     {
